@@ -1,0 +1,56 @@
+# Local planning document (never upload)
+实施计划.md
+
+# Python environments, caches and build outputs
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.idea/
+.vscode/
+*.pem
+*.key
+
+# Operating system and editor files
+.DS_Store
+._*
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Downloaded dataset (contains its own Git repository) and generated labels
+/data/source/
+/data/pose/
+
+# Model binaries are downloaded separately; the demo checkpoint is a Release asset
+/weights/*
+!/weights/README.md
+*.pt
+*.pth
+*.onnx
+*.engine
+*.mlpackage/
+
+# Training / evaluation outputs, recordings and local reports
+/runs/
+*.log
+*.cache
