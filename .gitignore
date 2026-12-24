@@ -41,7 +41,7 @@ Thumbs.db
 /data/source/
 /data/pose/
 
-# Model binaries are downloaded separately; the demo checkpoint is a Release asset
+# Model binaries are managed separately from source code
 /weights/*
 !/weights/README.md
 *.pt

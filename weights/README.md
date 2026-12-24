@@ -4,19 +4,17 @@
 
 ## 正式演示模型
 
-当前演示使用正式训练第 40 轮的 `best.pt`，通过私有仓库的 [v0.1.0 Release](https://github.com/CanCerLe0/hand_demo/releases/tag/v0.1.0) 分发，需要仓库访问权限。
+当前演示使用正式训练第 40 轮的 `best.pt`，保存在原开发机器的 `runs/day1/formal/weights/best.pt`。该文件约 29 MB，本次未上传，仓库尚无正式模型下载附件。
 
-在项目根目录使用已登录的 GitHub CLI 下载：
+在其他机器运行时，需要先从原开发机器复制该文件到相同的项目相对路径，再核对哈希：
 
 ```sh
-mkdir -p runs/day1/formal/weights
-gh release download v0.1.0 --repo CanCerLe0/hand_demo --pattern best.pt --dir runs/day1/formal/weights
 shasum -a 256 runs/day1/formal/weights/best.pt
 ```
 
 预期 SHA-256：`4abcf6c9cf48f57badb0a4a335c7c0828cc6277cc0d49ffb70052aaa4b1b6e79`。
 
-也可登录 GitHub 后从 Release 页面下载，将文件放到上述路径。已有模型时无需重复下载。安装 Python 依赖并放置正式模型后，即可运行实时摄像头；数据集仅在训练、自检或图片演示时需要。
+原开发机器已有模型，无需重新准备。安装 Python 依赖并放置正式模型后，即可运行实时摄像头；数据集仅在训练、自检或图片演示时需要。没有这份模型时，可按[数据准备说明](../data/README.md)重新训练，并通过 `scripts/demo.py --weights 路径` 使用新模型。
 
 ## 官方预训练模型
 

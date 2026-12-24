@@ -29,4 +29,4 @@ git -C data/source checkout 1578201844e8899c5514ffd849c48f75f7bd3e50
 .venv/bin/python scripts/train_pose.py formal
 ```
 
-训练输出保存在 `runs/day1/`。重新训练的文件不保证与演示发布权重具有相同哈希；`demo.command` 校验的是发布版本。使用自行训练的模型时可通过 `scripts/demo.py --weights 路径` 启动。
+训练输出保存在 `runs/day1/`。重新训练的文件不保证与原开发机器的正式演示权重具有相同哈希；`demo.command` 校验的是原演示版本。使用自行训练的模型时可通过 `scripts/demo.py --weights 路径` 启动。
